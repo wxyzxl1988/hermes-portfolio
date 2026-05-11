@@ -25,7 +25,7 @@
 
 ## 📬 联系方式
 
-- Email: your email
+- Email: wxyzxl1988@163.com
 - Upwork: https://www.upwork.com/o/profiles/users/_/
 
 ---
